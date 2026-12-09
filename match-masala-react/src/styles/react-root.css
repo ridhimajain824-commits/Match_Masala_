@@ -1,0 +1,8 @@
+/* React mounts the whole app inside <div id="root">.
+   The original pages had their content directly inside <body>, and some original CSS depends on that:
+   for example .account-page uses flexbox on <body> to centre the card.
+   "display: contents" makes the #root box disappear from the layout, so the page content
+   is positioned exactly as it was in the original HTML files. */
+#root {
+  display: contents;
+}
