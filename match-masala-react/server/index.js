@@ -228,6 +228,6 @@ const server = http.createServer(async (request, response) => {
   }
 });
 
-server.listen(PORT, "127.0.0.1", () => {
+server.listen(PORT, "0.0.0.0", () => {
   console.log(`Match Masala server running on http://localhost:${PORT}`);
 });
